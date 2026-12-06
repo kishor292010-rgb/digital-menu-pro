@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Digital Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span id="restaurant-name">DIGITAL MENU</span></a>
+    <span id="restaurant-tagline" class="tagline">A taste worth remembering</span>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">WELCOME</p><h1 id="hero-name">Discover our menu</h1>
+      <p id="restaurant-description" class="muted">Freshly prepared favourites, made for you.</p>
+    </section>
+    <section class="toolbar">
+      <div id="category-list" class="category-list"></div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="veg">Veg</button>
+        <button class="filter" data-filter="nonveg">Non-Veg</button>
+      </div>
+    </section>
+    <div id="notice" class="notice">Loading menu…</div>
+    <section id="menu-grid" class="menu-grid"></section>
+    <section class="contact-panel">
+      <div><p class="eyebrow">VISIT US</p><h2 id="contact-name">Come hungry. Leave happy.</h2><p id="restaurant-address" class="muted"></p></div>
+      <a id="whatsapp-link" class="gold-button" href="#" hidden>Contact / Order</a>
+    </section>
+  </main>
+  <footer>Powered by <strong>Digital Menu Pro</strong></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="menu.js"></script>
+</body></html>
